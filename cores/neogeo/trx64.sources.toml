@@ -1,0 +1,1368 @@
+schema = 1
+
+[[source]]
+id = "cpus/cpu-68000-fx68k"
+release = "kit-0.1.0"
+repository = "trx64-mc/sdk-foundation"
+commit = "082106aa073d8b38099ebea94d0d2959673d7310"
+archive_sha256 = "26c3f783da602fef5f16856bac67f8845cb503f728f284d5d81d8024e1f21096"
+
+[[source.file]]
+from = "blocks/cpus/cpu-68000-fx68k/variants/neogeo/fx68k.sv"
+to = "cores/neogeo/rtl/cpu/FX68K/fx68k.sv"
+sha256 = "af891ce5da4c754b1df076514bce7dab8aedbd25d49016772624b9bda475e541"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/cpus/cpu-68000-fx68k/fx68k.txt"
+to = "cores/neogeo/rtl/cpu/FX68K/fx68k.txt"
+sha256 = "2a7d451e8f7ae8683e4ec4f40a9b3adf91fb5c8b5d569c0f4cdb2b5de090811d"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/cpus/cpu-68000-fx68k/variants/neogeo/fx68kAlu.sv"
+to = "cores/neogeo/rtl/cpu/FX68K/fx68kAlu.sv"
+sha256 = "dfd5200118ad1585f8428cbaea0b436c6b6a6283dee431c8b2d6ab8524f9593e"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/cpus/cpu-68000-fx68k/microrom.mem"
+to = "cores/neogeo/rtl/cpu/FX68K/microrom.mem"
+sha256 = "9d13082be0cf4b04bff887e6da23de84f9f2ee4321f3a2576b4f9540615dece6"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/cpus/cpu-68000-fx68k/nanorom.mem"
+to = "cores/neogeo/rtl/cpu/FX68K/nanorom.mem"
+sha256 = "b3998009fb10605e8468cddf22fdd799a9792ba86f449de2e30615cfcefbeece"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/cpus/cpu-68000-fx68k/variants/neogeo/uaddrPla.sv"
+to = "cores/neogeo/rtl/cpu/FX68K/uaddrPla.sv"
+sha256 = "f99e62db62fbf01fe3747342f25d6ed76641a5d2dcac4e936031f3d12fbdb3cf"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/cpus/cpu-68000-fx68k/cpu_68k.v"
+to = "cores/neogeo/rtl/cpu/cpu_68k.v"
+sha256 = "a28a2d070ce254bf570c46634275cd7b284b8c2d071e8ddc3a0bb38b23a5967b"
+mode = "100644"
+
+[[source]]
+id = "cpus/cpu-z80-t80"
+release = "kit-0.1.0"
+repository = "trx64-mc/sdk-foundation"
+commit = "082106aa073d8b38099ebea94d0d2959673d7310"
+archive_sha256 = "26c3f783da602fef5f16856bac67f8845cb503f728f284d5d81d8024e1f21096"
+
+[[source.file]]
+from = "blocks/cpus/cpu-z80-t80/variants/neogeo/T80.vhd"
+to = "cores/neogeo/rtl/cpu/T80/T80.vhd"
+sha256 = "267af6d1f585f0754b5172c31854af7fae2c66e36c1958fe245e5b5026307e9c"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/cpus/cpu-z80-t80/T80_ALU.vhd"
+to = "cores/neogeo/rtl/cpu/T80/T80_ALU.vhd"
+sha256 = "823a062b8be873505ac16e627351a5105101243a11483bf8f2446214893b739e"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/cpus/cpu-z80-t80/T80_MCode.vhd"
+to = "cores/neogeo/rtl/cpu/T80/T80_MCode.vhd"
+sha256 = "78454892dea4cb2ea7ded844329d590160435d340b58e3bd39452645c513f45d"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/cpus/cpu-z80-t80/T80_Pack.vhd"
+to = "cores/neogeo/rtl/cpu/T80/T80_Pack.vhd"
+sha256 = "646954fa24baa028c3b349cc20ed87e79aee3fcc0f82de3426df59d7c0cd268c"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/cpus/cpu-z80-t80/T80_Reg.vhd"
+to = "cores/neogeo/rtl/cpu/T80/T80_Reg.vhd"
+sha256 = "b40f92eb96fc55fa0adc8ca1bbb20d99133ae1dfe3728b146e37ee00ef588783"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/cpus/cpu-z80-t80/variants/neogeo/T80pa.vhd"
+to = "cores/neogeo/rtl/cpu/T80/T80pa.vhd"
+sha256 = "485cca2b0540b618af90d46a7dd60063b26b5b4505d5c63d3c633ec5d5a28dc6"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/cpus/cpu-z80-t80/T80s.vhd"
+to = "cores/neogeo/rtl/cpu/T80/T80s.vhd"
+sha256 = "4c1f72fcf5133d0638da9bcc740ca609b5b7bf7daad69eb2450cd9957084433d"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/cpus/cpu-z80-t80/cpu_z80.v"
+to = "cores/neogeo/rtl/cpu/cpu_z80.v"
+sha256 = "ccf4f575ea5691cdab1279482448fe2488e7e6e8b92796c2f3a228caa2506d2d"
+mode = "100644"
+
+[[source]]
+id = "host-platform/av-port"
+release = "kit-0.1.0"
+repository = "trx64-mc/sdk-foundation"
+commit = "082106aa073d8b38099ebea94d0d2959673d7310"
+archive_sha256 = "26c3f783da602fef5f16856bac67f8845cb503f728f284d5d81d8024e1f21096"
+
+[[source.file]]
+from = "blocks/host-platform/av-port/avid_pins.xdc"
+to = "cores/neogeo/mono/avid_pins.xdc"
+sha256 = "d5e78300238d909cf343be5724167d5bad6ba4db2439155d8077e97d7c214eee"
+mode = "100644"
+
+[[source]]
+id = "host-platform/large-core-host"
+release = "kit-0.1.0"
+repository = "trx64-mc/sdk-foundation"
+commit = "082106aa073d8b38099ebea94d0d2959673d7310"
+archive_sha256 = "26c3f783da602fef5f16856bac67f8845cb503f728f284d5d81d8024e1f21096"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/variants/neogeo-fork/cache_cfg_pkg.vhd"
+to = "cores/neogeo/mono/cache_cfg_pkg.vhd"
+sha256 = "16fd2e90c03df1d64d4aafa1b0aeeb4f250d9add404941edb19ba2cf93a6ebeb"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/app_i2c.v"
+to = "cores/neogeo/mono/host/app_i2c.v"
+sha256 = "505afb25cf9d0824d61dce57192dd38a3b24cbb1a1df09eb97749b20144ffb7e"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/app_input.v"
+to = "cores/neogeo/mono/host/app_input.v"
+sha256 = "1a2728b74605c52ed1497f11707268b378c55dbcee03a90c9184b4e621c51d06"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/variants/neogeo/av_rgb.v"
+to = "cores/neogeo/mono/host/av_rgb.v"
+sha256 = "c34e580f1b98ff1a60dd458c849889d4a9123f979d5065b62507636cf979c2d8"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/bling_io.v"
+to = "cores/neogeo/mono/host/bling_io.v"
+sha256 = "eba3d176bdb815ed0e996c74f4ddc685ca8f55a5a3f5e472f0f26f081b3e5ead"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/bling_keyboard.v"
+to = "cores/neogeo/mono/host/bling_keyboard.v"
+sha256 = "afe37d0ac7b18313cf40d1e3ec5c5889bd63b775f3410104f72d01379a472ee4"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/bootrom_pkg.vhd"
+to = "cores/neogeo/mono/host/bootrom_pkg.vhd"
+sha256 = "23af547c23e6bfdceda087c3f48fecf800be3b485dfb4701e706a3219a9ebd33"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/c64_text.v"
+to = "cores/neogeo/mono/host/c64_text.v"
+sha256 = "32d91c43e9d011f15c7e0fbe14bf07e7f5f841676f21398b2ce320584c63e9b2"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/c64u_keyboard.v"
+to = "cores/neogeo/mono/host/c64u_keyboard.v"
+sha256 = "1e8d852d2ba4bc78be537b87b064dbed0713047317397ecdbf9210d5f29e5a9c"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/cache_cfg_pkg.vhd"
+to = "cores/neogeo/mono/host/cache_cfg_pkg.vhd"
+sha256 = "67a1cf45d1d470533ffa3534d001c92142c36011919759d2c5cbbdbdcb3978e9"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/cal_seq.v"
+to = "cores/neogeo/mono/host/cal_seq.v"
+sha256 = "c007f73250cd72b6850d894222d0891a62026883a5adead472fdb9026bc62236"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/cart_fill.v"
+to = "cores/neogeo/mono/host/cart_fill.v"
+sha256 = "234c00a1e1e1e07312682477ab5afea643bc533e2ff6fcd97204d9aa645f201d"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/case_leds.v"
+to = "cores/neogeo/mono/host/case_leds.v"
+sha256 = "22b0d1a93de85f2e23c0b3e5617790cb25cb42dea46575e161fecc7cbcebccba"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/cdce_mode.v"
+to = "cores/neogeo/mono/host/cdce_mode.v"
+sha256 = "38c385347918ba079946873cb82d82e4cf99ab0ead4d08afc7ba58e51ba13512"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/con_ring.v"
+to = "cores/neogeo/mono/host/con_ring.v"
+sha256 = "64140e6e8d80a39f4bfaaaa767aa611987a495ccd8b8a5fa7559915269dcd4b3"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/ddr2_ctrl.v"
+to = "cores/neogeo/mono/host/ddr2_ctrl.v"
+sha256 = "96814a264252bbd07cf2dec49b0b75f520907af2634877ee090160d0af51acad"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/ddr2_lean.v"
+to = "cores/neogeo/mono/host/ddr2_lean.v"
+sha256 = "c58e7384237ccb9176aa84f06a2bf86a0ed2bf34f8e3640b546bdad5a9a64b87"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/ddr2_pins.xdc"
+to = "cores/neogeo/mono/host/ddr2_pins.xdc"
+sha256 = "fe8a80feaaf6349cfcfdbb7e83547a1f07ecf922d25d9af7916515525546a691"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/ddr2_port.v"
+to = "cores/neogeo/mono/host/ddr2_port.v"
+sha256 = "470bf676b4fe289cb9c4f7f651347d1f17b46a15b1a7ec6cd40a94f2289916fb"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/dfx_decouple.v"
+to = "cores/neogeo/mono/host/dfx_decouple.v"
+sha256 = "a41ee63ac2564793e0a5ed4d0c358dc8c1b1745d37128f50b6b6759f3a4fbda9"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/esp_ctl.v"
+to = "cores/neogeo/mono/host/esp_ctl.v"
+sha256 = "e57b38bcf8c61a9c27fd2be1bd432cf0db8008218a737811c0bcc68ffe88b562"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/flash_gate.vhd"
+to = "cores/neogeo/mono/host/flash_gate.vhd"
+sha256 = "8e116d2031628c6610f268394d8ac33541f0a8a1c3d2b791798072080c685490"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/gideon_vhdl.tcl"
+to = "cores/neogeo/mono/host/gideon_vhdl.tcl"
+sha256 = "1ca451ab716e70bf6e4eb12950078b73813c9c943f1ca4734cfebf3d3ea60134"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/hdmi_enc/hdmi.v"
+to = "cores/neogeo/mono/host/hdmi_enc/hdmi.v"
+sha256 = "ea73b4f3edd0c4c5aa3b92205620342ba4568ac509ddc66f00164051051e49a6"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/hdmi_modes.vh"
+to = "cores/neogeo/mono/host/hdmi_modes.vh"
+sha256 = "adbd0161c4b2753a779de42a67280326e3544b04c493b7e6fed600593d45d768"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/variants/neogeo/hdmi_out.v"
+to = "cores/neogeo/mono/host/hdmi_out.v"
+sha256 = "626a542a197ed60c302da4c80aa16dd96a0c4afb198ea76af3bfeee8acd486b2"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/variants/neogeo/hdmi_timing.v"
+to = "cores/neogeo/mono/host/hdmi_timing.v"
+sha256 = "b8718614b240d322b7938e0067f6fbdbe1162b14d4039f5eabe8894f0459ed1a"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/i2s_out.v"
+to = "cores/neogeo/mono/host/i2s_out.v"
+sha256 = "a4e956a4c64ea7388944879b624320167744eb02ecb1fb7c8f69734a0e7f19bc"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/jtag_dbg.v"
+to = "cores/neogeo/mono/host/jtag_dbg.v"
+sha256 = "5562d6d760c1db985049915cb1b43ba89b0fba37e2eef8da7f81860d7c0870e9"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/mem/ovl_font12.mem"
+to = "cores/neogeo/mono/host/mem/ovl_font12.mem"
+sha256 = "a2e0a48430d58b6cd9b1af6e2095c83a5a2406c4d0516027faecfca052a2e3d4"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/mem/ovl_font8.mem"
+to = "cores/neogeo/mono/host/mem/ovl_font8.mem"
+sha256 = "73dd4f5861066a09dbdb1c7dc80ce8e5667374aac1e38ed6712ce144fd537aa4"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/mode_ctl.v"
+to = "cores/neogeo/mono/host/mode_ctl.v"
+sha256 = "c4de6fd49be113c941fa5a3685f42e0dcc5cd307de557ba81b16daf0c0a3ca6d"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/mode_req.v"
+to = "cores/neogeo/mono/host/mode_req.v"
+sha256 = "166aa061a1bea60715486973268ccbc5ab1ba6ddfaba1c9cf726f3d85a31719d"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/variants/neogeo/overlay.v"
+to = "cores/neogeo/mono/host/overlay.v"
+sha256 = "9638cb6770055b239b2b8bc69dda4eb5c8102819ae3c2a59b122cf586eaf3fa9"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/pal_ram.v"
+to = "cores/neogeo/mono/host/pal_ram.v"
+sha256 = "edfad4b74fb88e9c122f74d2359b11e69ca56a50e6ad6c956744656b6e1a37bd"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/pins.xdc"
+to = "cores/neogeo/mono/host/pins.xdc"
+sha256 = "4285a41fb9db6ab860be263191ba739110a3cf20e22a16496595c2aa7957632f"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/pix_layer.v"
+to = "cores/neogeo/mono/host/pix_layer.v"
+sha256 = "8a6bd970465bdac750580fda1e0e9229c6748e00569881c0d01fbf26e72c5ab9"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/pktport_host.v"
+to = "cores/neogeo/mono/host/pktport_host.v"
+sha256 = "1992075a38a2f9641193fcfa67cc8d104e9df46955d24a6fe783d70312535809"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/portlock_clk.v"
+to = "cores/neogeo/mono/host/portlock_clk.v"
+sha256 = "9557a50c17396c6f9ae13413486ad33ff042e9ee558107f2d1e4e0e973ae7ba8"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/pseudo_dpram_8x32_x7.vhd"
+to = "cores/neogeo/mono/host/pseudo_dpram_8x32_x7.vhd"
+sha256 = "dcd5b331c2c0928a24750e90a370a973f9d7a52410693286ca9da3c61b7201c1"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/reu_ddr_map.v"
+to = "cores/neogeo/mono/host/reu_ddr_map.v"
+sha256 = "79086cfb382b6cdb5242f674b4ad65ae072ebe446a5380cb4d32af68e0c029bf"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/rv_dbg.v"
+to = "cores/neogeo/mono/host/rv_dbg.v"
+sha256 = "32579aa9737ea91b8bee0b72004a25b5d157701ccf98895d435c65861d07e5f5"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/rv_dcache.vhd"
+to = "cores/neogeo/mono/host/rv_dcache.vhd"
+sha256 = "a1cdb64201875efe2f02c434002e6e0bf461706fb0fbf8d9cd49a488dc1b376d"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/rv_icache.vhd"
+to = "cores/neogeo/mono/host/rv_icache.vhd"
+sha256 = "6bdb07d1de94fa277d5a9a814c0f8718075ff06b816a49a347e97c49170d631e"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/rvlite_wrapper_dc.vhd"
+to = "cores/neogeo/mono/host/rvlite_wrapper_dc.vhd"
+sha256 = "28012962994c96b5426fe792929eb64468cd8990b183573dd0d49f35f215f3d9"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/variants/neogeo/top.v"
+to = "cores/neogeo/mono/host/top.v"
+sha256 = "f583970e480635b52f1e38006975d6936a14c686d69f223f0901694fb8a87261"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/variants/neogeo/trx_gain.v"
+to = "cores/neogeo/mono/host/trx_gain.v"
+sha256 = "29b0eecc12ed4e7595d826734e3d2eb649b9e0fc6630d5cb63e3862515e0521c"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/uci_unit.vhd"
+to = "cores/neogeo/mono/host/uci_unit.vhd"
+sha256 = "705179702e4be82a2d0235d6c9cb1706f79dedadcdbab760fd7c1219e697fc2a"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/ui_buttons.v"
+to = "cores/neogeo/mono/host/ui_buttons.v"
+sha256 = "c275c19ecf8826bce31eb0a7e4cddd49ef3b7b4fc2124d188a1ef5055217bb03"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/variants/neogeo/ultimate_sys.vhd"
+to = "cores/neogeo/mono/host/ultimate_sys.vhd"
+sha256 = "356f0a7d2f0a4264b3a61fc2fc477959b4881263261af1d3b412871a1bc2054b"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/usb_dpram.vhd"
+to = "cores/neogeo/mono/host/usb_dpram.vhd"
+sha256 = "a82bd587f45786ffffdc016840d1b388e74f1d5ad663d0d91f5d1089b4c37af0"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/usb_phy.v"
+to = "cores/neogeo/mono/host/usb_phy.v"
+sha256 = "edf86e3ce3ad9783da85f123a61ba31a3a3ba59403c67a730522e5c3bbf26a82"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/usb_pins.xdc"
+to = "cores/neogeo/mono/host/usb_pins.xdc"
+sha256 = "a54bef36e0616d4a55b58e5838c1d909aca4e0110cead44879c516c1bd3a99e2"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/vic_scaler.v"
+to = "cores/neogeo/mono/host/vic_scaler.v"
+sha256 = "256ffaa8d4cd613d603e058316ab82eb42959f03ff75958f09a402f026e28e6e"
+mode = "100644"
+
+[[source]]
+id = "io-chips/io-neogeo-system-chips"
+release = "kit-0.1.0"
+repository = "trx64-mc/sdk-foundation"
+commit = "082106aa073d8b38099ebea94d0d2959673d7310"
+archive_sha256 = "26c3f783da602fef5f16856bac67f8845cb503f728f284d5d81d8024e1f21096"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/C43.v"
+to = "cores/neogeo/rtl/cells/C43.v"
+sha256 = "0b0326710aec76f532a8f761ef2edb21fb5d635933da66f5719c08e5d9dfb004"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/bd3.v"
+to = "cores/neogeo/rtl/cells/bd3.v"
+sha256 = "74fb511d3364674849b1ebfdde3921b93dda506df1379819a5eeb51c925ab502"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/fdm.v"
+to = "cores/neogeo/rtl/cells/fdm.v"
+sha256 = "e645d877b8b836fe97e30edceaa54cea6845530fa604c8ac931220461df2f324"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/fds.v"
+to = "cores/neogeo/rtl/cells/fds.v"
+sha256 = "35e7fb0c715c3a17f355c44d8be0018368858197423c427fcc2e1f610c44db68"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/fds16bit.v"
+to = "cores/neogeo/rtl/cells/fds16bit.v"
+sha256 = "477f32689f30480ac9a885f11c8fdc23843620f559d396c4294debd31774c0bf"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/lt4.v"
+to = "cores/neogeo/rtl/cells/lt4.v"
+sha256 = "4febfa8dd621bcda84f3ccdf6f3843cfeb2920895dfc69e1d76b4320c3f3c8a0"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/c1_inputs.v"
+to = "cores/neogeo/rtl/io/c1_inputs.v"
+sha256 = "efffc77c1d32e187ed4ac0a27d8b0d66b1132452b9033a100dc84b880a2b3230"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/c1_regs.v"
+to = "cores/neogeo/rtl/io/c1_regs.v"
+sha256 = "fb75cf45e7bad1c6bffd979af0c182974129f7eaca8f390fb81637671aa250c7"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/c1_wait.v"
+to = "cores/neogeo/rtl/io/c1_wait.v"
+sha256 = "8a520405c9981f829d84cf09a5037687b4104d1478991991fb60b23e6aa3fb6b"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/clocks.v"
+to = "cores/neogeo/rtl/io/clocks.v"
+sha256 = "cf24e0e5ad044cf6f83d1dee6f0c5b8293544179f292b6c5d36d33d1da8407f5"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/com.v"
+to = "cores/neogeo/rtl/io/com.v"
+sha256 = "b5bb722334c95c479383507e54ddbd8181299ec46a3bd1aa98ab35f6f870829c"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/neo_c1.v"
+to = "cores/neogeo/rtl/io/neo_c1.v"
+sha256 = "fda4a96f61b9e62422ea0b6793c2a648e9be28e255fe5ab6a0f8f48d9f611bad"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/neo_d0.v"
+to = "cores/neogeo/rtl/io/neo_d0.v"
+sha256 = "82b2e3e375ec45b59348504462fd6a99680de7c553eb0e13da2bec0a024ff164"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/neo_e0.v"
+to = "cores/neogeo/rtl/io/neo_e0.v"
+sha256 = "de01642d802aeb9035949fcdb23a3f983f8b8d6b6602101f3679b6fda2af078e"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/neo_f0.v"
+to = "cores/neogeo/rtl/io/neo_f0.v"
+sha256 = "b3f63c802d1bf194ef3517e7ce5a75aa583347032570f4f5e69c4a0726389253"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/neo_g0.v"
+to = "cores/neogeo/rtl/io/neo_g0.v"
+sha256 = "c8e677d813c61c32d9a3e71e7ee8844b0da46cf4596101cd3a11955114afa7de"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/neo_pvc.v"
+to = "cores/neogeo/rtl/io/neo_pvc.v"
+sha256 = "c405d9cdd5b7c70ccc46b5e77cac86ea0795fbe3cf622ce13bdf0dab43068758"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/neo_sma.sv"
+to = "cores/neogeo/rtl/io/neo_sma.sv"
+sha256 = "3ea29678fc135c505d0b256e8f1e8b7e6bb47a2df504cba15d3c47bfa0e8b568"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/pcm.v"
+to = "cores/neogeo/rtl/io/pcm.v"
+sha256 = "07c7b01fb2b5cf25de35bd78668451002b3ea3e4bed456ca74a0ab98eeeec38b"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/register.v"
+to = "cores/neogeo/rtl/io/register.v"
+sha256 = "d72152a364270191b8b79ad6dfd66f510ec1e2d774d6399efb7b4203121b8163"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/resetp.v"
+to = "cores/neogeo/rtl/io/resetp.v"
+sha256 = "446df2fb5d3b03d7965ad5d7f6f36c16b9137277bd4367e00132e4c5e41ddfe2"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/syslatch.v"
+to = "cores/neogeo/rtl/io/syslatch.v"
+sha256 = "5b4d0d19ae8650d2e5ff5cd92e7b0201f9790b337d3fc0bb5cd59c6920bcff2a"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/upd4990.v"
+to = "cores/neogeo/rtl/io/upd4990.v"
+sha256 = "97d8aadd5d09ccfeb324d97ba466c18639c878f99af6f71e6caaff8dda9e64b0"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/watchdog.v"
+to = "cores/neogeo/rtl/io/watchdog.v"
+sha256 = "ef1e530f6b5a13cbc64a18c278bca090aa8f7429502b56fd54439ad2f5d17181"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/z80ctrl.v"
+to = "cores/neogeo/rtl/io/z80ctrl.v"
+sha256 = "74977dcedd1e94f94add9cb96d059320931f23ad814fa5015e4c98dc12415bbd"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/io-chips/io-neogeo-system-chips/zmc.v"
+to = "cores/neogeo/rtl/io/zmc.v"
+sha256 = "c7b5f5c37c1f4cf4a96e8e73e2dc2877b35b6eae3133d1d467bee563f195d6e7"
+mode = "100644"
+
+[[source]]
+id = "reference-machines/ddt-mandelbrot"
+release = "kit-0.1.0"
+repository = "trx64-mc/sdk-foundation"
+commit = "082106aa073d8b38099ebea94d0d2959673d7310"
+archive_sha256 = "26c3f783da602fef5f16856bac67f8845cb503f728f284d5d81d8024e1f21096"
+
+[[source.file]]
+from = "blocks/reference-machines/ddt-mandelbrot/mono/host/gtp_pins.xdc"
+to = "cores/neogeo/mono/host/gtp_pins.xdc"
+sha256 = "15c16bfc09b3312791c94c1538b62c471a3f7958920dc3ebafd0925eaff7edba"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/ddt-mandelbrot/mono/host/hdmi_enc/LICENSE-APACHE"
+to = "cores/neogeo/mono/host/hdmi_enc/LICENSE-APACHE"
+sha256 = "7c6c1ea9fbe1f376e2fc1ff4b0e5fe3f9896dd41f9fff101b7e69994a55f0d56"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/ddt-mandelbrot/mono/host/hdmi_enc/LICENSE-MIT"
+to = "cores/neogeo/mono/host/hdmi_enc/LICENSE-MIT"
+sha256 = "b39d2287911147fbe58a5a288aa0f2a38b4459575e168551c2a3e3853e01536d"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/ddt-mandelbrot/mono/host/hdmi_enc/audio_clock_regeneration_packet.sv"
+to = "cores/neogeo/mono/host/hdmi_enc/audio_clock_regeneration_packet.sv"
+sha256 = "c07e7b7b928792464d69f34d41b56fec380d2c4829f66bd864db383a2f326464"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/ddt-mandelbrot/mono/host/hdmi_enc/auxiliary_video_information_info_frame.sv"
+to = "cores/neogeo/mono/host/hdmi_enc/auxiliary_video_information_info_frame.sv"
+sha256 = "67a76d1f52e149306115f67180874bdfd63cd64def86ea3bc8124f83cedd412d"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/ddt-mandelbrot/mono/host/hdmi_enc/packet_assembler.sv"
+to = "cores/neogeo/mono/host/hdmi_enc/packet_assembler.sv"
+sha256 = "9345b3f303b4fed881a06856d62e43b93ba64376f50ca93165d0111e600ee822"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/ddt-mandelbrot/mono/host/hdmi_enc/packet_picker.sv"
+to = "cores/neogeo/mono/host/hdmi_enc/packet_picker.sv"
+sha256 = "b73a96bc5dc89ad9df82d0757883edb5e70038d6638857d6459a65c69662d083"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/ddt-mandelbrot/mono/host/hdmi_enc/tmds_channel.sv"
+to = "cores/neogeo/mono/host/hdmi_enc/tmds_channel.sv"
+sha256 = "24bc60b92e12b2b9b9ab1a5f52ef6785a3f582aa40f3771015c1ac46d1086d91"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/ddt-mandelbrot/mono/host/hdmi_gtp.v"
+to = "cores/neogeo/mono/host/hdmi_gtp.v"
+sha256 = "d651cc7d8c165b14bf7767b19e3eee942b180bddf01df0c9f2f090bf20bdda0c"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/ddt-mandelbrot/mono/host/tmds_rep.v"
+to = "cores/neogeo/mono/host/tmds_rep.v"
+sha256 = "e03eb52fc0bb63b5d80b1163e2ef1b9c6367ba2ce1dc3c3bec5cb70edfa12eed"
+mode = "100644"
+
+[[source]]
+id = "reference-machines/neogeo"
+release = "kit-0.1.0"
+repository = "trx64-mc/sdk-foundation"
+commit = "082106aa073d8b38099ebea94d0d2959673d7310"
+archive_sha256 = "26c3f783da602fef5f16856bac67f8845cb503f728f284d5d81d8024e1f21096"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/core_timing.tcl"
+to = "cores/neogeo/core_timing.tcl"
+sha256 = "17ff614663f808f6949a09888fb810fbb73219537e725718c0e65ce88dc137f7"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/fix/irq.v.diff"
+to = "cores/neogeo/fix/irq.v.diff"
+sha256 = "9fe36d9cccdb7e5b205b417f7478faeb43cf5814e45b7bfedab311a3cae20b10"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/fix/jt12_div.v.diff"
+to = "cores/neogeo/fix/jt12_div.v.diff"
+sha256 = "d9ac7189156b72a34fe9266d12d60c9e90ca0d0fe7df116a6b2af3bd2c9b133e"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/fix/lspc2_a2.v.diff"
+to = "cores/neogeo/fix/lspc2_a2.v.diff"
+sha256 = "f6fd03c7f9ff52fbca5b6e64782201158dccfb8dc3ec2d07d1057d0316fc4d02"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/layer2_neogeo.v"
+to = "cores/neogeo/layer2_neogeo.v"
+sha256 = "ae5dd0968b45d35dca81270f901a86fee123a74e7caa3976008caa58f7bd2b87"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/mono/build_mono.tcl"
+to = "cores/neogeo/mono/build_mono.tcl"
+sha256 = "e4f60f7434e53211b4a38c58c983439ba837963b115f8bc41d38423034cdde3a"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/mono/stubs/overlay_stub.v"
+to = "cores/neogeo/mono/stubs/overlay_stub.v"
+sha256 = "2f3595fad375a40827b0281f22632c4044165ebf7d0c0c397d3cb976b1e9cc6c"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/mono/synth_ooc.tcl"
+to = "cores/neogeo/mono/synth_ooc.tcl"
+sha256 = "91bce33aae592c07ec34e89d70358c8e9828911e828528f86a0872ae4bab3009"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/rtl/LICENSE"
+to = "cores/neogeo/rtl/LICENSE"
+sha256 = "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/rtl/NOTICE"
+to = "cores/neogeo/rtl/NOTICE"
+sha256 = "3e29e9be47955a372eaf30c2067a26b325133eaab8223e9c6c802071ba91bf2d"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/rtl/SHA256SUMS"
+to = "cores/neogeo/rtl/SHA256SUMS"
+sha256 = "77ead48ffc89b4a04cf47b7b6f745625348a77cb359fd288dc7cf7e3778429bc"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/rtl/neogeo.sv"
+to = "cores/neogeo/rtl/neogeo.sv"
+sha256 = "c4ea084d73b05c8971ba6b516a191c3b94d711fcc3e3592a16881044434e5ca3"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/sources.tcl"
+to = "cores/neogeo/sources.tcl"
+sha256 = "419dde7c47a8a28a7692c250cf2c75f668f3cf1fabfdf0d9994bf221f7fc8ed7"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/trx/neo_audio.v"
+to = "cores/neogeo/trx/neo_audio.v"
+sha256 = "83f4924dbe86fa945df38daf0f8137a93c20bd4dae2493a2ec9652fcad5b0b2c"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/trx/neo_bk.v"
+to = "cores/neogeo/trx/neo_bk.v"
+sha256 = "cb439ec9bcb9b1c3af8b5120941a61d10d6e98b39233873eafc767719a76db06"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/trx/neo_clk48.v"
+to = "cores/neogeo/trx/neo_clk48.v"
+sha256 = "09cbbcbe688e90f636c2a19f0e40d83c9edbbcf818112fde58cc184c2371b3fd"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/trx/neo_core.v"
+to = "cores/neogeo/trx/neo_core.v"
+sha256 = "af51cf5ca218642f57b77c8e53a4df90695d3be6976f096e0248018db6d38f04"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/trx/neo_lc.v"
+to = "cores/neogeo/trx/neo_lc.v"
+sha256 = "b113762de599860c09e44fce9787d82bc3c030bad3331d2a83b32669cd43bd95"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/trx/neo_mem.v"
+to = "cores/neogeo/trx/neo_mem.v"
+sha256 = "44c4ef6c97754dc42b725ab94481a5cfac4dffb7a754d049c622a6b1a4429385"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/trx/neo_memcard.v"
+to = "cores/neogeo/trx/neo_memcard.v"
+sha256 = "8fe74e021a22d0dc1f1b00fd1f291e3642fff926ff8cf2d41c559f5d88a96bbe"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/trx/neo_mux.v"
+to = "cores/neogeo/trx/neo_mux.v"
+sha256 = "c693224f3ac6aacd775748c69018cd1d284bb4a86650914b609430ea635ca40c"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/trx/neo_pad.v"
+to = "cores/neogeo/trx/neo_pad.v"
+sha256 = "f8ed58f8b36291e7d68a57affe59e5eddd2bca9b0593cc322d033a4fc9956434"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/trx/neo_pixw.v"
+to = "cores/neogeo/trx/neo_pixw.v"
+sha256 = "5f9ce4c693e09790ea43eb8968b4f2756e4ec4437a8a990aa40ca519d46b5ec9"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/trx/neo_ram.v"
+to = "cores/neogeo/trx/neo_ram.v"
+sha256 = "7422845cc04ab39ffa902b2108b9796ee69f4494dbff6afba02a9e587cb2b8b4"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/trx/neo_regs.v"
+to = "cores/neogeo/trx/neo_regs.v"
+sha256 = "65a4a675338d946449dc29825f7292f0a0ea6c44e54e9bd025bbc0749e09f076"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/reference-machines/neogeo/trx/neo_top.v"
+to = "cores/neogeo/trx/neo_top.v"
+sha256 = "1a715c392756bde5ea7c391351ab534a07a66e6de345b0d74361afafd0cc5a86"
+mode = "100644"
+
+[[source]]
+id = "sound-chips/sound-jt12"
+release = "kit-0.1.0"
+repository = "trx64-mc/sdk-foundation"
+commit = "082106aa073d8b38099ebea94d0d2959673d7310"
+archive_sha256 = "26c3f783da602fef5f16856bac67f8845cb503f728f284d5d81d8024e1f21096"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/variants/neogeo-fix/hdl/jt12_div.v"
+to = "cores/neogeo/fix/jt12_div.v"
+sha256 = "316e88f9a1382c3633f9f0ccdafc22c3602aefbbe1cfbde64fc982173a28c478"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/LICENSE"
+to = "cores/neogeo/rtl/jt12/LICENSE"
+sha256 = "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/adpcm/jt10_adpcm.v"
+to = "cores/neogeo/rtl/jt12/hdl/adpcm/jt10_adpcm.v"
+sha256 = "bde15367241204f6f7f444f7dd2979f3cb7e3c837df40cd74699f7814650210d"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/adpcm/jt10_adpcm_acc.v"
+to = "cores/neogeo/rtl/jt12/hdl/adpcm/jt10_adpcm_acc.v"
+sha256 = "a0c5f404dc28ab4dada70b3feea61476714df84b70f555d3d8dc850efbc0891c"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/adpcm/jt10_adpcm_cnt.v"
+to = "cores/neogeo/rtl/jt12/hdl/adpcm/jt10_adpcm_cnt.v"
+sha256 = "b1f32808d71576799b520ab99e0e4175193ca2e546f9a18188699a78b6d3637d"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/adpcm/jt10_adpcm_dbrom.v"
+to = "cores/neogeo/rtl/jt12/hdl/adpcm/jt10_adpcm_dbrom.v"
+sha256 = "9ec98f60d31c4a6a928db993c967ee80a659d9d77c5658515778c878c735af28"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/adpcm/jt10_adpcm_div.v"
+to = "cores/neogeo/rtl/jt12/hdl/adpcm/jt10_adpcm_div.v"
+sha256 = "cbaaad79fff16df5c9d5f34e9be6d6811cff85121798139be34b19b36d791c07"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/adpcm/jt10_adpcm_drvA.v"
+to = "cores/neogeo/rtl/jt12/hdl/adpcm/jt10_adpcm_drvA.v"
+sha256 = "ebdafe62c58f1627108789475699c0ec5696f284e0dc4bfdae9101b3297fcbf9"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/adpcm/jt10_adpcm_drvB.v"
+to = "cores/neogeo/rtl/jt12/hdl/adpcm/jt10_adpcm_drvB.v"
+sha256 = "bb1010421e7565f51215bb5e411ca8229000ec0f1ecf858ba2cc5e4d4ea02181"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/adpcm/jt10_adpcm_gain.v"
+to = "cores/neogeo/rtl/jt12/hdl/adpcm/jt10_adpcm_gain.v"
+sha256 = "94e454f3cec16f24932adbeece10c0c02afc8faf1b3625e8687d779f6f3919db"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/adpcm/jt10_adpcma_lut.v"
+to = "cores/neogeo/rtl/jt12/hdl/adpcm/jt10_adpcma_lut.v"
+sha256 = "0aa5eb92479cc7753f038f9c1715bbe7fa78ba9d413cbd4e987273a753223baf"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/adpcm/jt10_adpcmb.v"
+to = "cores/neogeo/rtl/jt12/hdl/adpcm/jt10_adpcmb.v"
+sha256 = "dd257407b107792437bab7f70479a56b7233afd5bf33b7118420800d93f37980"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/adpcm/jt10_adpcmb_cnt.v"
+to = "cores/neogeo/rtl/jt12/hdl/adpcm/jt10_adpcmb_cnt.v"
+sha256 = "48697a0aa124b5a18b39b727d6fad91bc63c68e2c4ce126911d3fa4597344875"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/adpcm/jt10_adpcmb_gain.v"
+to = "cores/neogeo/rtl/jt12/hdl/adpcm/jt10_adpcmb_gain.v"
+sha256 = "e8ce4953be4ef31cb7929d5d3d12a9d16cc97c7212a0ca09093c4d24a5b653a5"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/adpcm/jt10_adpcmb_interpol.v"
+to = "cores/neogeo/rtl/jt12/hdl/adpcm/jt10_adpcmb_interpol.v"
+sha256 = "b91016dc06f8fc9dd48169fa0c6538873c34dae9d8c2fecde2b04815e420422f"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/adpcm/jt10_cen_burst.v"
+to = "cores/neogeo/rtl/jt12/hdl/adpcm/jt10_cen_burst.v"
+sha256 = "720550af9699db08c17d77707557fd08c031e44ad0310a5befea14772c0ac553"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt10.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt10.v"
+sha256 = "59412610079336061bd3b45b3d7594b670b1b32633e9cbfedac215a7ec2d38c9"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt10_acc.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt10_acc.v"
+sha256 = "e849cdffbdbd62a1b012186c1be570da986ae5f96531e5bdfc2a27e9ca0ece20"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_acc.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_acc.v"
+sha256 = "a80895c07a4024af1ae9cfd4baf92bf1dfbc85e9d15e782ce1b96927b5340760"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_csr.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_csr.v"
+sha256 = "4aaabf1cdaeaa1e7af133ebd48874c9619738b9f8ff579ed5ef24b7a11e8790d"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_div.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_div.v"
+sha256 = "c0e834ce45468fecc975699bcb82224af5dca60a7ce2c9ba559a1b6d6f997c64"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_dout.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_dout.v"
+sha256 = "cfc26791f2cc21d2f39d600fa5776c2887ffe641071ca7f231a6a8aa92a3dde0"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_eg.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_eg.v"
+sha256 = "a6d21dbd10c4203153bd923e16bc4aeaeee97bad5d442e3fcbfed4c85a86d58a"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_eg_cnt.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_eg_cnt.v"
+sha256 = "f659140c6881fc5222da3bb4cc9a532935529b66c624cd3ddd38611b7ec08aec"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_eg_comb.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_eg_comb.v"
+sha256 = "1ca6e221ef0e222d2ea4d6aecff5426901d17b7863bcfa147a9630847b85a76f"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_eg_ctrl.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_eg_ctrl.v"
+sha256 = "f570518cdd0b653bff9e9c03d4fb0c45e74b898a6de0db0420750328dc7dee29"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_eg_final.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_eg_final.v"
+sha256 = "100cd049e409adfb47e4fd4f648c16e63d5222f5c8d7baec1e894a22e076f151"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_eg_pure.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_eg_pure.v"
+sha256 = "23a12e8fcc946ae8d967f52566e60c1da1b5d68245d9a80ecae548c9de461cef"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_eg_step.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_eg_step.v"
+sha256 = "77af630259cee627739e5bfd2f31fb37d421cf2342323baf109a4d0f8f546569"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_exprom.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_exprom.v"
+sha256 = "53ca640b882ad1e485f84896f88a20bc9d572f0771f34d1771a1a3e6a9a06e22"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_kon.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_kon.v"
+sha256 = "278906bed31509c70d31643a458ed6d4633cf10bf8d7833283594a0e63377245"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_lfo.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_lfo.v"
+sha256 = "67839ad9271072b535be20e5a7b3fcd5b8b71472897a19e49f8868f27f0d3e27"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_logsin.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_logsin.v"
+sha256 = "372d99205ac743b16bbafe937a8c3b5b4dbed104c336f44f74a45800e52c74e0"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_mmr.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_mmr.v"
+sha256 = "7fb3e34239ad189919b81966a8746514fad28aa58bfcb018334472c7ddf922e8"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_mod.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_mod.v"
+sha256 = "74d9ccf472bd9ea4d21829caa8a5545cada9200e80a69db7216a22f1cda90079"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_op.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_op.v"
+sha256 = "9e3cc26a78e981dbe1d71cee83415da04729cb38e9b3a25a84cc90ba0d61b954"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_pcm.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_pcm.v"
+sha256 = "3b68b1dc76cad3df9a87b1328fb39cff6095433c8e9ce2189898979080a1a45d"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_pg.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_pg.v"
+sha256 = "45adc7c30419cdfd39c2377b12f0822dacc0cca3bbacb33f70a42f0e840a41ac"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_pg_comb.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_pg_comb.v"
+sha256 = "5aac7ff07533fd1764c6f23efeea653c4c2a0019b177aa6f7fca5676f12000bd"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_pg_dt.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_pg_dt.v"
+sha256 = "ea54be76a10628d35263a75140e4f028cbaf54abb9d0721f2d3f18bece90f6e3"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_pg_inc.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_pg_inc.v"
+sha256 = "5c766037c4138062ce2e2b5a6c9442d6fc9b4c9338739ac9e8ae2ee8be0ded9c"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_pg_sum.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_pg_sum.v"
+sha256 = "928128558cf56ecdc35d3b7c2de8509ed32ca25e577f001f7aea0d72212fe424"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_pm.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_pm.v"
+sha256 = "1365093deeea115f3ff2c684d94c28a738b446c0223bb95c5b32b6a8f2b7edbc"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_reg.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_reg.v"
+sha256 = "d8f43102281ab4a37d784510e33743c55c313e6aef0e26bc4db2c3b63d42bab3"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_reg_ch.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_reg_ch.v"
+sha256 = "24b615009a818fee7919c67b91ea9e4122f0dd37a83c63f47dea5d2940aa6357"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_rst.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_rst.v"
+sha256 = "5aadf3d18c8e52f046c89f675b202f5f0571ef715f2a120ca4cb91fcbd86b678"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_sh.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_sh.v"
+sha256 = "a698c891f13593b273d6120dd31eb05bc45119998e4baa4bcc8ea0b8d17432e4"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_sh24.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_sh24.v"
+sha256 = "d15232653c91ecf7ad20f89259b083cd59ee343ed6d909b94d08e509ac98feae"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_sh_rst.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_sh_rst.v"
+sha256 = "0d427495887c559af139b029492d42c38a672437b8f7604e8346dc9d4b0ee6b6"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_single_acc.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_single_acc.v"
+sha256 = "f989b34f1947c158a767702a433855d03b13dbe5ff3391c7e28db206008d2f42"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_sumch.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_sumch.v"
+sha256 = "f6b274620e265af8785503d47e4b2035ac253a45677d12976c63bda04efd83ef"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_timers.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_timers.v"
+sha256 = "56627912f918db6b5f53a034d9e551182fc7cffe70bfd9d9d68ac7909eb8597f"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/jt12_top.v"
+to = "cores/neogeo/rtl/jt12/hdl/jt12_top.v"
+sha256 = "a02dc6451c6ae5a7d9dc87d651b88d4276319b64e1e0fc1ea5522b742a7d60cb"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/mixer/jt12_comb.v"
+to = "cores/neogeo/rtl/jt12/hdl/mixer/jt12_comb.v"
+sha256 = "9fe2041147fbc379a9a0dc189e284ff660bdb67c4d146de41fb559fde88848b8"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/mixer/jt12_decim.v"
+to = "cores/neogeo/rtl/jt12/hdl/mixer/jt12_decim.v"
+sha256 = "6a00bae9ab9fe2921c23bb18965d60bc450dc1e6d63b0421e42bf0b39a0af662"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/mixer/jt12_fm_uprate.v"
+to = "cores/neogeo/rtl/jt12/hdl/mixer/jt12_fm_uprate.v"
+sha256 = "3248669e622fa111c122838395db1ef71795b6abc6974802869ab2fd9f21e7de"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/mixer/jt12_genmix.v"
+to = "cores/neogeo/rtl/jt12/hdl/mixer/jt12_genmix.v"
+sha256 = "0a72ab15e644e7de6351442391d1f4147b74521252052a29594c16b841dc4206"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt12/hdl/mixer/jt12_interpol.v"
+to = "cores/neogeo/rtl/jt12/hdl/mixer/jt12_interpol.v"
+sha256 = "cf735da30db48cb22f1753dcdb344a35fc60a011597da9e514ec1dc69998882a"
+mode = "100644"
+
+[[source]]
+id = "sound-chips/sound-jt49"
+release = "kit-0.1.0"
+repository = "trx64-mc/sdk-foundation"
+commit = "082106aa073d8b38099ebea94d0d2959673d7310"
+archive_sha256 = "26c3f783da602fef5f16856bac67f8845cb503f728f284d5d81d8024e1f21096"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt49/hdl/jt49.v"
+to = "cores/neogeo/rtl/jt49/hdl/jt49.v"
+sha256 = "85889ff6faf4eb8ccf1e005507e6112124828bd811aa6cbcaf7b169899819567"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt49/hdl/jt49_bus.v"
+to = "cores/neogeo/rtl/jt49/hdl/jt49_bus.v"
+sha256 = "037cea5b1562b8da936513b77e603707fb3492968a2cbdfc72c3aede5d930e06"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt49/hdl/jt49_cen.v"
+to = "cores/neogeo/rtl/jt49/hdl/jt49_cen.v"
+sha256 = "66cc36c3adad00a542ad9afe4b58d8d61f412c82102fdfe7f13f68a437b8db31"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt49/hdl/jt49_div.v"
+to = "cores/neogeo/rtl/jt49/hdl/jt49_div.v"
+sha256 = "29016ab9648ae14a04d16cf367e04ee479a68b974c1f85a0db476886920774e5"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt49/hdl/jt49_eg.v"
+to = "cores/neogeo/rtl/jt49/hdl/jt49_eg.v"
+sha256 = "ac0f253bddf2d378260b8c0678506034e5326b5a27a8b7c22949ffc0c956fdaf"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt49/hdl/jt49_exp.v"
+to = "cores/neogeo/rtl/jt49/hdl/jt49_exp.v"
+sha256 = "1d9d8ba79ac31f72ae9c2c8f1c05194252ac4eac3c654b16f74c15fd21203587"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/sound-chips/sound-jt49/hdl/jt49_noise.v"
+to = "cores/neogeo/rtl/jt49/hdl/jt49_noise.v"
+sha256 = "f3ef937c4634c924e2b21c6aa0cc69f76bdd1d97a18c9447fafd562f0b49bc08"
+mode = "100644"
+
+[[source]]
+id = "video-chips/video-neogeo-lspc"
+release = "kit-0.1.0"
+repository = "trx64-mc/sdk-foundation"
+commit = "082106aa073d8b38099ebea94d0d2959673d7310"
+archive_sha256 = "26c3f783da602fef5f16856bac67f8845cb503f728f284d5d81d8024e1f21096"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/variants/neogeo-fix/irq.v"
+to = "cores/neogeo/fix/irq.v"
+sha256 = "f387da7ba7f025b57b4873729349fb59ccea41358b3aa68718ee3d790c7ba72c"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/variants/neogeo-fix/lspc2_a2.v"
+to = "cores/neogeo/fix/lspc2_a2.v"
+sha256 = "2a3aa2243079d4b88bc1683a3f458cb3ecb6b343177d877835266f11b0c98659"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/autoanim.v"
+to = "cores/neogeo/rtl/video/autoanim.v"
+sha256 = "cf961da3bb0edfea459d4bbd29bcdb7b2fd9df6acd7ea9efb855c63b87495600"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/fast_cycle.v"
+to = "cores/neogeo/rtl/video/fast_cycle.v"
+sha256 = "03356b71579b96f9738e731480fd24b8343d99ea7be91374fd10e2dc408bce9e"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/hshrink.v"
+to = "cores/neogeo/rtl/video/hshrink.v"
+sha256 = "8b1142ef74b76828dd7750a9988e91241a7bf471041919b72231a01aa6d4f0d4"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/irq.v"
+to = "cores/neogeo/rtl/video/irq.v"
+sha256 = "c8b89ecc2eece05257b2f1eb3b919f981eb73de9f331b7e8ca5e56299600b2bc"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/linebuffer.v"
+to = "cores/neogeo/rtl/video/linebuffer.v"
+sha256 = "83930d468bd88efdba3dfab8cb6ec9002315e093646c79630158345abe0c625b"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/lspc2_a2.v"
+to = "cores/neogeo/rtl/video/lspc2_a2.v"
+sha256 = "513ec0d102aebab2ff5e03275358925b6e89e3180ec9247a020f87bf6f0a328b"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/lspc2_clk.v"
+to = "cores/neogeo/rtl/video/lspc2_clk.v"
+sha256 = "4a455d67b8ed73545360d42f1fd575801d799f29e27c140f1ade59b3ff2a05f2"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/lspc_regs.v"
+to = "cores/neogeo/rtl/video/lspc_regs.v"
+sha256 = "f3e03157edc54271c4c4532ac937cec531049cb361082ed4e819b6fd24b95aad"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/lspc_timer.v"
+to = "cores/neogeo/rtl/video/lspc_timer.v"
+sha256 = "1add8b4286bfbd797dab3b1f2b097650554360ed9182a822059860e2e58ea2ad"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/neo_273.v"
+to = "cores/neogeo/rtl/video/neo_273.v"
+sha256 = "646196ddbf037740833a0ab6eb6bbdceb143c4ec780f211c0e1b4e980389e7e8"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/neo_b1.v"
+to = "cores/neogeo/rtl/video/neo_b1.v"
+sha256 = "eb1dc3f24782a10c57c0d7bc970806a7c3a7c73ec3aa568cd8a930f52ca01965"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/neo_cmc.v"
+to = "cores/neogeo/rtl/video/neo_cmc.v"
+sha256 = "64c0f8786b6875666098d16e12ddce59f26be7b673cecc1b6a29df3ddc8f1427"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/slow_cycle.v"
+to = "cores/neogeo/rtl/video/slow_cycle.v"
+sha256 = "9a66019d33485055ca774e1ca424316fb7d889e801116df1e6f55a312a9451a8"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/videosync.v"
+to = "cores/neogeo/rtl/video/videosync.v"
+sha256 = "d06a1a2ca24571d6e3ab2a4a7280459b9c56e503bea0018f452f857a91b6f276"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/video-chips/video-neogeo-lspc/zmc2_dot.v"
+to = "cores/neogeo/rtl/video/zmc2_dot.v"
+sha256 = "38064482c1904bd73188dc83bae51bd74eb5ec848bb070af9784d543ae593999"
+mode = "100644"
+
+[[source]]
+id = "video-chips/video-vicii-kawari"
+release = "kit-0.1.0"
+repository = "trx64-mc/sdk-foundation"
+commit = "082106aa073d8b38099ebea94d0d2959673d7310"
+archive_sha256 = "26c3f783da602fef5f16856bac67f8845cb503f728f284d5d81d8024e1f21096"
+
+[[source.file]]
+from = "blocks/video-chips/video-vicii-kawari/LICENSE"
+to = "cores/neogeo/rtl/jt49/LICENSE"
+sha256 = "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+mode = "100644"
