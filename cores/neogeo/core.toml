@@ -1,7 +1,7 @@
 # The core's descriptor. Moved from TRX64U-MultiCore (PROVENANCE.md). The gateware's build variant is in build.tcl, not here.
 id           = "neogeo"
 name         = "SNK Neo Geo"
-version      = "0.1.0"
+version      = "0.2.0"
 experimental = true
 layer2_extra = ["av_v60"]
 icon         = "logo/icon.rgb565"

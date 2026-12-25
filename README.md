@@ -4,7 +4,7 @@ The SNK Neo Geo for TRX64U MultiCore on the C64 Ultimate and the Ultimate 64 Eli
 
 | Core | Folder | Version |
 |---|---|---|
-| SNK Neo Geo | `cores/neogeo/` | 0.1.0 |
+| SNK Neo Geo | `cores/neogeo/` | 0.2.0 |
 
 Each core is a large core: its own bitstream, its own `.cor`, its own app. State in the registry: experimental.
 
