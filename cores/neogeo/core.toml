@@ -2,6 +2,7 @@
 id           = "neogeo"
 name         = "SNK Neo Geo"
 version      = "0.2.0"
+parts        = ["t50", "t100"]
 experimental = true
 layer2_extra = ["av_v60"]
 icon         = "logo/icon.rgb565"
