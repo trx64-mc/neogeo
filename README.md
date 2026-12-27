@@ -1,14 +1,20 @@
 # SNK Neo Geo
 
-The SNK Neo Geo for TRX64U MultiCore on the C64 Ultimate and the Ultimate 64 Elite II (XC7A50T).
+The SNK Neo Geo for TRX64U MultiCore on the C64 Ultimate and the Ultimate 64 Elite II (XC7A50T or XC7A100T).
 
 | Core | Folder | Version |
 |---|---|---|
-| SNK Neo Geo | `cores/neogeo/` | 0.2.0 |
+| SNK Neo Geo | `cores/neogeo/` | 0.3.0 |
 
 Each core is a large core: its own bitstream, its own `.cor`, its own app. State in the registry: experimental.
 
 Games as `.neo` files.
+
+## New in 0.3.0
+
+- **For both FPGAs**: a release holds one file for a board with the XC7A50T (`neogeo.cor`) and one for a board with the XC7A100T (`neogeo_100T.cor`), with the same version. F8 System of host 0.4.0 shows the board's FPGA. On the card the name is always `neogeo.cor`.
+- **`Reset` and `Restart Core`** are the first two rows of F1. `Reset` resets the machine. `Restart Core` starts the core completely new, as from the host's menu: the core, the ROMs and the settings. The files in the media slots stay in. This needs MultiCore 0.4.0; an older host loads the ROMs again and resets the machine. The row `Restart core` in F8 is gone.
+- **A new browser asks at the board**: the screen shows a question with a code, and RETURN allows it. One permission is good for the host and for all cores that have this change.
 
 ## ROMs
 

@@ -1,7 +1,8 @@
 core NEO_ SNK Neo Geo
 area F1 Home
   tab 1 Home
-    task Reset (closes the menu)
+    fixed Reset
+    fixed Restart Core
     media Cartridge
     fixed Save as config...
     fixed Load config...
@@ -27,7 +28,6 @@ area F5 NEO GEO
 area F8 System (shifted)
   tab 1 System
     heading Actions
-    fixed Restart core
     fixed Return to host menu
     fixed Power cycle
     fixed Power off
