@@ -41,7 +41,7 @@ neogeoapp control mme_neo_fail neogeo.cc 's/^        mount_notify(c, 0); *\/\/ t
 neogeoapp control mme_neo_folder neogeo.cc 's/"folder %s", arg/"%s", arg/' $NEOM
 neogeoapp run neogeo_pad test_pad.cc $NEOD
 neogeoapp run neogeo_keywalk test_keywalk.cc libfiles.cc instfiles.cc instcore.cc $NEOA
-neogeoapp run neogeo_uicover test_uicover.cc uiapp.cc libfiles.cc $SVC $NEOA
+neogeoapp run neogeo_uicover test_uicover.cc uiapp.cc appdlg.cc libfiles.cc $SVC $NEOA
 # the Neo Geo's rows of the host's ROM table: gen_romreq built as the Neo Geo's app, its rows (and the trx64u rows it emits) in the host's table
 t_romreq_neogeo() {
   local INC=("${INC_NEOGEO[@]}") CORE_TESTS="$TESTS_NEOGEO" APPLIB="$NEOLIB"
