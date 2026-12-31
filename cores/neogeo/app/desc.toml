@@ -225,3 +225,57 @@ ext = ".neo"
   op = "neogeo.run"
   bind = [ { arg = "path", file = true } ]
   closes_menu = true
+
+# T389 D10: the status panels of the web page and the terminal (api.md 10.2)
+[[panel]]
+title = "MACHINE"
+rows = [
+  { label = "System", setting = "System type" },
+  { label = "BIOS", setting = "BIOS" },
+  { label = "Video", setting = "Video mode" },
+  { label = "Picture", state = "video.line" },
+  { label = "Up", state = "machine.uptime" },
+]
+
+[[panel]]
+title = "MEDIA"
+rows = [
+  { label = "Cartridge", state = "neogeo.cartridge.image" },
+  { label = "Memory card", setting = "Memory card" },
+  { label = "SD", state = "media.sd" },
+  { label = "USB0", state = "media.usb0" },
+]
+
+[[panel]]
+title = "DIP"
+rows = [
+  { label = "Settings menu", setting = "[DIP] Settings menu" },
+  { label = "Free play", setting = "[DIP] Free play" },
+  { label = "Freeze", setting = "[DIP] Freeze" },
+]
+
+[[panel]]
+title = "INPUT"
+rows = [
+  { label = "Joystick ports", setting = "Joystick ports" },
+  { label = "Pad map", setting = "Pad map" },
+]
+
+# T389 D11: the core's own operations in words (api.md 10.3)
+[[command]]
+op = "neogeo.run"
+title = "Run a game"
+help = "Loads a .neo game and starts it."
+word = "/run"
+
+[[command]]
+op = "neogeo.run_dir"
+title = "Run a ROM set folder"
+help = "Loads a ROM set from a folder; the path is the folder and the set's name."
+word = "/rundir"
+
+[[command]]
+op = "neogeo.save_now"
+title = "Save the memory card"
+help = "Writes the memory card and the backup RAM to their files now."
+word = "/savecard"
