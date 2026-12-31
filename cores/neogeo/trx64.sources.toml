@@ -119,10 +119,10 @@ mode = "100644"
 
 [[source]]
 id = "host-platform/large-core-host"
-release = "kit-0.1.0"
+release = "kit-0.3.0"
 repository = "trx64-mc/sdk-foundation"
-commit = "082106aa073d8b38099ebea94d0d2959673d7310"
-archive_sha256 = "26c3f783da602fef5f16856bac67f8845cb503f728f284d5d81d8024e1f21096"
+commit = "1d023ea6b5ddbeea1caef5dc7848417640cc5408"
+archive_sha256 = "4d0b46a81964ec16662542052baccdb208833535a6d7381b4d705bb99bcf07f5"
 
 [[source.file]]
 from = "blocks/host-platform/large-core-host/variants/neogeo-fork/cache_cfg_pkg.vhd"
@@ -199,7 +199,7 @@ mode = "100644"
 [[source.file]]
 from = "blocks/host-platform/large-core-host/case_leds.v"
 to = "cores/neogeo/mono/host/case_leds.v"
-sha256 = "22b0d1a93de85f2e23c0b3e5617790cb25cb42dea46575e161fecc7cbcebccba"
+sha256 = "0b0425d1bc0562eacde81e8eb9735107d1248367fc6bb1c08b8b20ba3a3e55fd"
 mode = "100644"
 
 [[source.file]]
@@ -259,7 +259,7 @@ mode = "100644"
 [[source.file]]
 from = "blocks/host-platform/large-core-host/gideon_vhdl.tcl"
 to = "cores/neogeo/mono/host/gideon_vhdl.tcl"
-sha256 = "1ca451ab716e70bf6e4eb12950078b73813c9c943f1ca4734cfebf3d3ea60134"
+sha256 = "48697225a4e34d39707276ea17f96134d228fd77c526dd8ac34a8754a44f85d2"
 mode = "100644"
 
 [[source.file]]
@@ -283,7 +283,7 @@ mode = "100644"
 [[source.file]]
 from = "blocks/host-platform/large-core-host/variants/neogeo/hdmi_timing.v"
 to = "cores/neogeo/mono/host/hdmi_timing.v"
-sha256 = "b8718614b240d322b7938e0067f6fbdbe1162b14d4039f5eabe8894f0459ed1a"
+sha256 = "875949f83c56a234127a716a55e78b9c5970baf4cf4f899bf5e077ded31813df"
 mode = "100644"
 
 [[source.file]]
@@ -337,7 +337,7 @@ mode = "100644"
 [[source.file]]
 from = "blocks/host-platform/large-core-host/pins.xdc"
 to = "cores/neogeo/mono/host/pins.xdc"
-sha256 = "4285a41fb9db6ab860be263191ba739110a3cf20e22a16496595c2aa7957632f"
+sha256 = "b34680f478ae435e68957f747a94840ef4f567172cd5bf3943511a6bf2736a2f"
 mode = "100644"
 
 [[source.file]]
@@ -397,7 +397,7 @@ mode = "100644"
 [[source.file]]
 from = "blocks/host-platform/large-core-host/variants/neogeo/top.v"
 to = "cores/neogeo/mono/host/top.v"
-sha256 = "f583970e480635b52f1e38006975d6936a14c686d69f223f0901694fb8a87261"
+sha256 = "5a75bf5fd4cd35d16ec9ed1b472b3ee70c36040701541573710cdde2c9ea1ca9"
 mode = "100644"
 
 [[source.file]]
@@ -421,7 +421,7 @@ mode = "100644"
 [[source.file]]
 from = "blocks/host-platform/large-core-host/variants/neogeo/ultimate_sys.vhd"
 to = "cores/neogeo/mono/host/ultimate_sys.vhd"
-sha256 = "356f0a7d2f0a4264b3a61fc2fc477959b4881263261af1d3b412871a1bc2054b"
+sha256 = "5c74f9c44bab5564fa6df9c162c4d667caa7a3b9dfba4a0f15fab1d0e9808f2d"
 mode = "100644"
 
 [[source.file]]
@@ -446,6 +446,12 @@ mode = "100644"
 from = "blocks/host-platform/large-core-host/vic_scaler.v"
 to = "cores/neogeo/mono/host/vic_scaler.v"
 sha256 = "256ffaa8d4cd613d603e058316ab82eb42959f03ff75958f09a402f026e28e6e"
+mode = "100644"
+
+[[source.file]]
+from = "blocks/host-platform/large-core-host/spdif_out.v"
+to = "cores/neogeo/mono/host/spdif_out.v"
+sha256 = "7d5ccc5606918a7523be9db16a9683c6d4851e7f91ad6ae071f60463d85fb50d"
 mode = "100644"
 
 [[source]]
